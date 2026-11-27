@@ -1,0 +1,9 @@
+{
+  "appId": "com.luna.dicegame",
+  "appName": "木桌掷骰子",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

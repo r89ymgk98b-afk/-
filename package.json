@@ -1,0 +1,19 @@
+{
+  "name": "dice-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "木桌掷骰子 - Capacitor Android 项目",
+  "scripts": {
+    "build:web": "echo 'Static web project, no build step'",
+    "cap:sync": "npx cap sync",
+    "cap:android": "npx cap add android",
+    "android:debug": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
